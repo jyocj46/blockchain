@@ -1,0 +1,10 @@
+# Core Libraries for Data Handling and Machine Learning
+pandas
+numpy
+scikit-learn
+
+# Library for making API requests to Etherscan
+requests
+
+# Tableau Python Server
+tabpy
